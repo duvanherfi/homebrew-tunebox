@@ -1,6 +1,6 @@
 cask "tunebox" do
-  version "0.1.13,14"
-  sha256 "111552dedcba0d84a86fbc628c7112004038eadfe7fcd31a3fe4d10f176f8743"
+  version "0.1.14,15"
+  sha256 "a67f6b16ba35529c5b1cc07e2baa2b4c50eeb5054d51cc24d178fb2197c39f50"
 
   url "https://github.com/duvanherfi/tunebox/releases/download/v#{version.csv.first}/tunebox-#{version.csv.first}+#{version.csv.second}.dmg"
   name "Tunebox"
